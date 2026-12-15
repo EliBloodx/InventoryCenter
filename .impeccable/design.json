@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T14:51:54.390Z",
+  "title": "Design System: Inventario del taller",
+  "extensions": {
+    "colorMeta": {
+      "steel": {
+        "role": "secondary",
+        "displayName": "Powder-Coat Steel",
+        "canonical": "#2f4a63",
+        "tonalRamp": [
+          "oklch(15% 0.019 247.5)",
+          "oklch(26.4% 0.043 247.5)",
+          "oklch(37.9% 0.054 247.5)",
+          "oklch(49.3% 0.054 247.5)",
+          "oklch(60.7% 0.054 247.5)",
+          "oklch(72.1% 0.054 247.5)",
+          "oklch(83.6% 0.043 247.5)",
+          "oklch(95% 0.019 247.5)"
+        ]
+      },
+      "steel-deep": {
+        "role": "secondary",
+        "displayName": "Steel Deep",
+        "canonical": "#243a4f",
+        "tonalRamp": [
+          "oklch(15% 0.016 248.2)",
+          "oklch(26.4% 0.038 248.2)",
+          "oklch(37.9% 0.046 248.2)",
+          "oklch(49.3% 0.046 248.2)",
+          "oklch(60.7% 0.046 248.2)",
+          "oklch(72.1% 0.046 248.2)",
+          "oklch(83.6% 0.038 248.2)",
+          "oklch(95% 0.016 248.2)"
+        ]
+      },
+      "steel-line": {
+        "role": "secondary",
+        "displayName": "Steel Line",
+        "canonical": "#47627b",
+        "tonalRamp": [
+          "oklch(15% 0.018 247)",
+          "oklch(26.4% 0.042 247)",
+          "oklch(37.9% 0.052 247)",
+          "oklch(49.3% 0.052 247)",
+          "oklch(60.7% 0.052 247)",
+          "oklch(72.1% 0.052 247)",
+          "oklch(83.6% 0.042 247)",
+          "oklch(95% 0.018 247)"
+        ]
+      },
+      "cabinet": {
+        "role": "secondary",
+        "displayName": "Cabinet",
+        "canonical": "#3b566f",
+        "tonalRamp": [
+          "oklch(15% 0.018 247.2)",
+          "oklch(26.4% 0.042 247.2)",
+          "oklch(37.9% 0.053 247.2)",
+          "oklch(49.3% 0.053 247.2)",
+          "oklch(60.7% 0.053 247.2)",
+          "oklch(72.1% 0.053 247.2)",
+          "oklch(83.6% 0.042 247.2)",
+          "oklch(95% 0.018 247.2)"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Steel Ground",
+        "canonical": "#e7ebee",
+        "tonalRamp": [
+          "oklch(15% 0.002 239.8)",
+          "oklch(26.4% 0.005 239.8)",
+          "oklch(37.9% 0.006 239.8)",
+          "oklch(49.3% 0.006 239.8)",
+          "oklch(60.7% 0.006 239.8)",
+          "oklch(72.1% 0.006 239.8)",
+          "oklch(83.6% 0.005 239.8)",
+          "oklch(95% 0.002 239.8)"
+        ]
+      },
+      "drawer": {
+        "role": "neutral",
+        "displayName": "Drawer Face",
+        "canonical": "#c9d3db",
+        "tonalRamp": [
+          "oklch(15% 0.005 241.8)",
+          "oklch(26.4% 0.013 241.8)",
+          "oklch(37.9% 0.016 241.8)",
+          "oklch(49.3% 0.016 241.8)",
+          "oklch(60.7% 0.016 241.8)",
+          "oklch(72.1% 0.016 241.8)",
+          "oklch(83.6% 0.013 241.8)",
+          "oklch(95% 0.005 241.8)"
+        ]
+      },
+      "drawer-hover": {
+        "role": "neutral",
+        "displayName": "Drawer Hover",
+        "canonical": "#d5dde4",
+        "tonalRamp": [
+          "oklch(15% 0.005 244.3)",
+          "oklch(26.4% 0.01 244.3)",
+          "oklch(37.9% 0.013 244.3)",
+          "oklch(49.3% 0.013 244.3)",
+          "oklch(60.7% 0.013 244.3)",
+          "oklch(72.1% 0.013 244.3)",
+          "oklch(83.6% 0.01 244.3)",
+          "oklch(95% 0.005 244.3)"
+        ]
+      },
+      "drawer-edge": {
+        "role": "neutral",
+        "displayName": "Drawer Edge",
+        "canonical": "#aab6c0",
+        "tonalRamp": [
+          "oklch(15% 0.007 243)",
+          "oklch(26.4% 0.016 243)",
+          "oklch(37.9% 0.02 243)",
+          "oklch(49.3% 0.02 243)",
+          "oklch(60.7% 0.02 243)",
+          "oklch(72.1% 0.02 243)",
+          "oklch(83.6% 0.016 243)",
+          "oklch(95% 0.007 243)"
+        ]
+      },
+      "frame": {
+        "role": "neutral",
+        "displayName": "Frame Grey",
+        "canonical": "#8c99a4",
+        "tonalRamp": [
+          "oklch(15% 0.008 243.6)",
+          "oklch(26.4% 0.018 243.6)",
+          "oklch(37.9% 0.022 243.6)",
+          "oklch(49.3% 0.022 243.6)",
+          "oklch(60.7% 0.022 243.6)",
+          "oklch(72.1% 0.022 243.6)",
+          "oklch(83.6% 0.018 243.6)",
+          "oklch(95% 0.008 243.6)"
+        ]
+      },
+      "label": {
+        "role": "neutral",
+        "displayName": "Label White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0 89.9)",
+          "oklch(26.4% 0 89.9)",
+          "oklch(37.9% 0 89.9)",
+          "oklch(49.3% 0 89.9)",
+          "oklch(60.7% 0 89.9)",
+          "oklch(72.1% 0 89.9)",
+          "oklch(83.6% 0 89.9)",
+          "oklch(95% 0 89.9)"
+        ]
+      },
+      "control-edge": {
+        "role": "neutral",
+        "displayName": "Control Edge",
+        "canonical": "#b4c0ca",
+        "tonalRamp": [
+          "oklch(15% 0.007 243)",
+          "oklch(26.4% 0.016 243)",
+          "oklch(37.9% 0.019 243)",
+          "oklch(49.3% 0.019 243)",
+          "oklch(60.7% 0.019 243)",
+          "oklch(72.1% 0.019 243)",
+          "oklch(83.6% 0.016 243)",
+          "oklch(95% 0.007 243)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1a232b",
+        "tonalRamp": [
+          "oklch(15% 0.007 245.5)",
+          "oklch(26.4% 0.016 245.5)",
+          "oklch(37.9% 0.02 245.5)",
+          "oklch(49.3% 0.02 245.5)",
+          "oklch(60.7% 0.02 245.5)",
+          "oklch(72.1% 0.02 245.5)",
+          "oklch(83.6% 0.016 245.5)",
+          "oklch(95% 0.007 245.5)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "canonical": "#4e5b66",
+        "tonalRamp": [
+          "oklch(15% 0.008 243.8)",
+          "oklch(26.4% 0.02 243.8)",
+          "oklch(37.9% 0.024 243.8)",
+          "oklch(49.3% 0.024 243.8)",
+          "oklch(60.7% 0.024 243.8)",
+          "oklch(72.1% 0.024 243.8)",
+          "oklch(83.6% 0.02 243.8)",
+          "oklch(95% 0.008 243.8)"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink 3",
+        "canonical": "#6b7884",
+        "tonalRamp": [
+          "oklch(15% 0.008 246.1)",
+          "oklch(26.4% 0.02 246.1)",
+          "oklch(37.9% 0.024 246.1)",
+          "oklch(49.3% 0.024 246.1)",
+          "oklch(60.7% 0.024 246.1)",
+          "oklch(72.1% 0.024 246.1)",
+          "oklch(83.6% 0.02 246.1)",
+          "oklch(95% 0.008 246.1)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#d3dae0",
+        "tonalRamp": [
+          "oklch(15% 0.004 243.7)",
+          "oklch(26.4% 0.009 243.7)",
+          "oklch(37.9% 0.011 243.7)",
+          "oklch(49.3% 0.011 243.7)",
+          "oklch(60.7% 0.011 243.7)",
+          "oklch(72.1% 0.011 243.7)",
+          "oklch(83.6% 0.009 243.7)",
+          "oklch(95% 0.004 243.7)"
+        ]
+      },
+      "pull": {
+        "role": "primary",
+        "displayName": "Drawer-Pull Red",
+        "canonical": "#d2452f",
+        "tonalRamp": [
+          "oklch(15% 0.063 31.6)",
+          "oklch(26.4% 0.146 31.6)",
+          "oklch(37.9% 0.181 31.6)",
+          "oklch(49.3% 0.181 31.6)",
+          "oklch(60.7% 0.181 31.6)",
+          "oklch(72.1% 0.181 31.6)",
+          "oklch(83.6% 0.146 31.6)",
+          "oklch(95% 0.063 31.6)"
+        ]
+      },
+      "pull-deep": {
+        "role": "primary",
+        "displayName": "Pull Deep",
+        "canonical": "#b33622",
+        "tonalRamp": [
+          "oklch(15% 0.058 31.8)",
+          "oklch(26.4% 0.133 31.8)",
+          "oklch(37.9% 0.165 31.8)",
+          "oklch(49.3% 0.165 31.8)",
+          "oklch(60.7% 0.165 31.8)",
+          "oklch(72.1% 0.165 31.8)",
+          "oklch(83.6% 0.133 31.8)",
+          "oklch(95% 0.058 31.8)"
+        ]
+      },
+      "pull-ink": {
+        "role": "primary",
+        "displayName": "Pull Ink",
+        "canonical": "#b2321f",
+        "tonalRamp": [
+          "oklch(15% 0.059 31.5)",
+          "oklch(26.4% 0.135 31.5)",
+          "oklch(37.9% 0.168 31.5)",
+          "oklch(49.3% 0.168 31.5)",
+          "oklch(60.7% 0.168 31.5)",
+          "oklch(72.1% 0.168 31.5)",
+          "oklch(83.6% 0.135 31.5)",
+          "oklch(95% 0.059 31.5)"
+        ]
+      },
+      "low": {
+        "role": "state",
+        "displayName": "Low Amber",
+        "canonical": "#9a5b00",
+        "tonalRamp": [
+          "oklch(15% 0.042 65.1)",
+          "oklch(26.4% 0.096 65.1)",
+          "oklch(37.9% 0.119 65.1)",
+          "oklch(49.3% 0.119 65.1)",
+          "oklch(60.7% 0.119 65.1)",
+          "oklch(72.1% 0.119 65.1)",
+          "oklch(83.6% 0.096 65.1)",
+          "oklch(95% 0.042 65.1)"
+        ]
+      },
+      "low-bg": {
+        "role": "state",
+        "displayName": "Low Tint",
+        "canonical": "#fbefd9",
+        "tonalRamp": [
+          "oklch(15% 0.011 82.8)",
+          "oklch(26.4% 0.026 82.8)",
+          "oklch(37.9% 0.032 82.8)",
+          "oklch(49.3% 0.032 82.8)",
+          "oklch(60.7% 0.032 82.8)",
+          "oklch(72.1% 0.032 82.8)",
+          "oklch(83.6% 0.026 82.8)",
+          "oklch(95% 0.011 82.8)"
+        ]
+      },
+      "out": {
+        "role": "state",
+        "displayName": "Out Red",
+        "canonical": "#b3261e",
+        "tonalRamp": [
+          "oklch(15% 0.062 28.7)",
+          "oklch(26.4% 0.144 28.7)",
+          "oklch(37.9% 0.178 28.7)",
+          "oklch(49.3% 0.178 28.7)",
+          "oklch(60.7% 0.178 28.7)",
+          "oklch(72.1% 0.178 28.7)",
+          "oklch(83.6% 0.144 28.7)",
+          "oklch(95% 0.062 28.7)"
+        ]
+      },
+      "out-bg": {
+        "role": "state",
+        "displayName": "Out Tint",
+        "canonical": "#fbe5e2",
+        "tonalRamp": [
+          "oklch(15% 0.009 26.9)",
+          "oklch(26.4% 0.02 26.9)",
+          "oklch(37.9% 0.025 26.9)",
+          "oklch(49.3% 0.025 26.9)",
+          "oklch(60.7% 0.025 26.9)",
+          "oklch(72.1% 0.025 26.9)",
+          "oklch(83.6% 0.02 26.9)",
+          "oklch(95% 0.009 26.9)"
+        ]
+      },
+      "out-ink": {
+        "role": "state",
+        "displayName": "Out Ink",
+        "canonical": "#7d1b15",
+        "tonalRamp": [
+          "oklch(15% 0.047 28.6)",
+          "oklch(26.4% 0.108 28.6)",
+          "oklch(37.9% 0.134 28.6)",
+          "oklch(49.3% 0.134 28.6)",
+          "oklch(60.7% 0.134 28.6)",
+          "oklch(72.1% 0.134 28.6)",
+          "oklch(83.6% 0.108 28.6)",
+          "oklch(95% 0.047 28.6)"
+        ]
+      },
+      "ok": {
+        "role": "state",
+        "displayName": "Saved Green",
+        "canonical": "#2f6b45",
+        "tonalRamp": [
+          "oklch(15% 0.031 153.6)",
+          "oklch(26.4% 0.071 153.6)",
+          "oklch(37.9% 0.088 153.6)",
+          "oklch(49.3% 0.088 153.6)",
+          "oklch(60.7% 0.088 153.6)",
+          "oklch(72.1% 0.088 153.6)",
+          "oklch(83.6% 0.071 153.6)",
+          "oklch(95% 0.031 153.6)"
+        ]
+      },
+      "group-equipamiento": {
+        "role": "category",
+        "displayName": "Equipamiento Ink",
+        "canonical": "#4a78a8",
+        "tonalRamp": [
+          "oklch(15% 0.032 250.7)",
+          "oklch(26.4% 0.073 250.7)",
+          "oklch(37.9% 0.091 250.7)",
+          "oklch(49.3% 0.091 250.7)",
+          "oklch(60.7% 0.091 250.7)",
+          "oklch(72.1% 0.091 250.7)",
+          "oklch(83.6% 0.073 250.7)",
+          "oklch(95% 0.032 250.7)"
+        ]
+      },
+      "group-electronicos": {
+        "role": "category",
+        "displayName": "Electrónicos Ink",
+        "canonical": "#3c8a57",
+        "tonalRamp": [
+          "oklch(15% 0.039 152.6)",
+          "oklch(26.4% 0.089 152.6)",
+          "oklch(37.9% 0.11 152.6)",
+          "oklch(49.3% 0.11 152.6)",
+          "oklch(60.7% 0.11 152.6)",
+          "oklch(72.1% 0.11 152.6)",
+          "oklch(83.6% 0.089 152.6)",
+          "oklch(95% 0.039 152.6)"
+        ]
+      },
+      "group-consumibles": {
+        "role": "category",
+        "displayName": "Consumibles Ink",
+        "canonical": "#b98216",
+        "tonalRamp": [
+          "oklch(15% 0.045 77.4)",
+          "oklch(26.4% 0.104 77.4)",
+          "oklch(37.9% 0.129 77.4)",
+          "oklch(49.3% 0.129 77.4)",
+          "oklch(60.7% 0.129 77.4)",
+          "oklch(72.1% 0.129 77.4)",
+          "oklch(83.6% 0.104 77.4)",
+          "oklch(95% 0.045 77.4)"
+        ]
+      },
+      "group-repuestos": {
+        "role": "category",
+        "displayName": "Repuestos Ink",
+        "canonical": "#7a5ca3",
+        "tonalRamp": [
+          "oklch(15% 0.039 302.3)",
+          "oklch(26.4% 0.09 302.3)",
+          "oklch(37.9% 0.112 302.3)",
+          "oklch(49.3% 0.112 302.3)",
+          "oklch(60.7% 0.112 302.3)",
+          "oklch(72.1% 0.112 302.3)",
+          "oklch(83.6% 0.09 302.3)",
+          "oklch(95% 0.039 302.3)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "stock": {
+        "displayName": "Stock",
+        "purpose": "Quantity read-out in the detail panel."
+      },
+      "code-lg": {
+        "displayName": "Code Large",
+        "purpose": "Location code on the detail label."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Location code on every drawer label."
+      },
+      "quantity": {
+        "displayName": "Quantity",
+        "purpose": "Drawer quantity."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Item name in the detail panel."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "App name in the top bar."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, data-row terms, counts."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Fieldset legends and detail section headings."
+      },
+      "tag": {
+        "displayName": "Tag",
+        "purpose": "Stock-state tags."
+      }
+    },
+    "shadows": [
+      {
+        "name": "floating-add",
+        "value": "0 6px 18px rgba(26, 35, 43, 0.3)",
+        "purpose": "Phone floating \"Añadir artículo\" button only."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 3px rgba(47, 74, 99, 0.2)",
+        "purpose": "Form fields on focus, with a Steel border."
+      },
+      {
+        "name": "sheet-backdrop",
+        "value": "rgba(22, 32, 42, 0.5)",
+        "purpose": "Dialog backdrop behind open sheets."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Sheets, drawer press and pull."
+      },
+      {
+        "name": "state-change",
+        "value": "150ms",
+        "purpose": "Color and border transitions on controls."
+      },
+      {
+        "name": "press",
+        "value": "100-120ms",
+        "purpose": "Button 1px and drawer 2px press offsets, step scale 0.96."
+      },
+      {
+        "name": "sheet-side",
+        "value": "240ms slide-in from translateX(48px), fade",
+        "purpose": "Detail panel pulled out like a drawer."
+      },
+      {
+        "name": "sheet-form",
+        "value": "200ms lift from translateY(16px), fade",
+        "purpose": "Create and edit form."
+      },
+      {
+        "name": "sheet-phone",
+        "value": "240ms rise from translateY(32px), fade",
+        "purpose": "All sheets on phone."
+      },
+      {
+        "name": "skeleton-pulse",
+        "value": "1.2s ease-in-out infinite alternate, opacity 1 to 0.55",
+        "purpose": "Loading drawers."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "durations clamped to 0.01ms",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1023px"
+      },
+      {
+        "name": "phone",
+        "value": "719px"
+      },
+      {
+        "name": "narrow",
+        "value": "359px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one red action per view: add an item, save the form.",
+      "html": "<button class=\"ds-btn ds-btn-primary\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14M5 12h14\"/></svg><span>Añadir artículo</span></button>",
+      "css": ".ds-btn { font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 18px; border: 1px solid transparent; border-radius: 4px; font-weight: 600; font-size: 16px; line-height: 1; cursor: pointer; transition: background-color 150ms, border-color 150ms, color 150ms, transform 100ms; } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 2px solid #d2452f; outline-offset: 2px; } .ds-btn-primary { background: #d2452f; color: #fff; } .ds-btn-primary:hover { background: #b33622; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "White outlined action: edit, retry, clear filters.",
+      "html": "<button class=\"ds-btn ds-btn-secondary\">Editar</button>",
+      "css": ".ds-btn { font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 18px; border: 1px solid transparent; border-radius: 4px; font-weight: 600; font-size: 16px; line-height: 1; cursor: pointer; transition: background-color 150ms, border-color 150ms, color 150ms, transform 100ms; } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 2px solid #d2452f; outline-offset: 2px; } .ds-btn-secondary { background: #fff; border-color: #b4c0ca; color: #1a232b; } .ds-btn-secondary:hover { border-color: #2f4a63; }"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Transparent action for cancel and dismiss.",
+      "html": "<button class=\"ds-btn ds-btn-quiet\">Cancelar</button>",
+      "css": ".ds-btn { font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 18px; border: 1px solid transparent; border-radius: 4px; font-weight: 600; font-size: 16px; line-height: 1; cursor: pointer; transition: background-color 150ms, border-color 150ms, color 150ms, transform 100ms; } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 2px solid #d2452f; outline-offset: 2px; } .ds-btn-quiet { background: transparent; color: #4e5b66; } .ds-btn-quiet:hover { background: #dde3e8; color: #1a232b; }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Confirms a delete, shown only inside the confirm step.",
+      "html": "<button class=\"ds-btn ds-btn-danger\">Sí, borrar</button>",
+      "css": ".ds-btn { font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 18px; border: 1px solid transparent; border-radius: 4px; font-weight: 600; font-size: 16px; line-height: 1; cursor: pointer; transition: background-color 150ms, border-color 150ms, color 150ms, transform 100ms; } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 2px solid #d2452f; outline-offset: 2px; } .ds-btn-danger { background: #b3261e; color: #fff; } .ds-btn-danger:hover { background: #941f18; }"
+    },
+    {
+      "name": "Group Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Group filter with swatch and count; pressed fills steel.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"true\">Todos <span class=\"ds-chip-count\">128</span></button><button class=\"ds-chip\" aria-pressed=\"false\"><i style=\"background:#3c8a57\"></i>Electrónicos <span class=\"ds-chip-count\">74</span></button></div>",
+      "css": ".ds-chips { display: flex; gap: 8px; flex-wrap: wrap; } .ds-chip { font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 1px solid #b9c3cb; border-radius: 4px; background: #fff; color: #1a232b; font-weight: 500; font-size: 15px; cursor: pointer; transition: background-color 150ms, border-color 150ms, color 150ms; } .ds-chip i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; } .ds-chip:hover { border-color: #2f4a63; } .ds-chip:focus-visible { outline: 2px solid #d2452f; outline-offset: 2px; } .ds-chip:active { background: #e7ebee; } .ds-chip-count { font-family: 'Barlow Condensed', 'Barlow', 'Arial Narrow', sans-serif; font-weight: 600; font-variant-numeric: tabular-nums; color: #6b7884; } .ds-chip[aria-pressed=\"true\"] { background: #2f4a63; border-color: #2f4a63; color: #fff; } .ds-chip[aria-pressed=\"true\"] .ds-chip-count { color: #c3d0db; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Labeled form field with hint; steel focus halo.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Ubicación</span><input class=\"ds-input\" placeholder=\"A-12\"><span class=\"ds-field-hint\">Cajón o estante donde se guarda</span></label>",
+      "css": ".ds-field { font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; display: grid; gap: 6px; max-width: 320px; } .ds-field-label { font-size: 14px; font-weight: 500; color: #4e5b66; } .ds-field-hint { font-size: 13px; color: #6b7884; } .ds-input { font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; width: 100%; min-height: 46px; padding: 0 12px; border: 1px solid #b4c0ca; border-radius: 4px; background: #fff; color: #1a232b; font-size: 16px; box-sizing: border-box; transition: border-color 150ms, box-shadow 150ms; } .ds-input:hover { border-color: #8c99a4; } .ds-input:focus, .ds-input:focus-visible { outline: none; border-color: #2f4a63; box-shadow: 0 0 0 3px rgba(47, 74, 99, 0.2); } .ds-input:active { border-color: #2f4a63; }"
+    },
+    {
+      "name": "Drawer",
+      "kind": "card",
+      "refersTo": "drawer-face",
+      "description": "Signature component: one item as a cabinet drawer with its label card and pull.",
+      "html": "<div class=\"ds-cabinet\"><button class=\"ds-drawer\"><span class=\"ds-label\"><span class=\"ds-code\">A-12</span><span class=\"ds-name\">Resistencia 10 kΩ 1/4 W</span><span class=\"ds-sub\">CF-10K · 5%</span><span class=\"ds-foot\"><span class=\"ds-qty\">8<small>uds</small></span><span class=\"ds-tag ds-tag-low\">Reponer</span></span></span><span class=\"ds-pull\"></span></button></div>",
+      "css": ".ds-cabinet { background: #3b566f; border: 1px solid #243a4f; border-radius: 6px; padding: 12px; max-width: 280px; } .ds-drawer { font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; display: flex; flex-direction: column; width: 100%; padding: 9px 9px 7px; border: 1px solid #aab6c0; border-radius: 3px; background: linear-gradient(180deg, #d3dce3 0%, #c9d3db 100%); text-align: left; cursor: pointer; color: #1a232b; transition: background 150ms, transform 120ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-drawer:hover { background: #d5dde4; } .ds-drawer:active { transform: translateY(2px); } .ds-drawer:focus-visible { outline: 2px solid #d2452f; outline-offset: 2px; } .ds-label { display: flex; flex-direction: column; gap: 2px; min-height: 124px; padding: 10px 12px; background: #fff; border: 3px solid #8c99a4; border-radius: 2px; box-sizing: border-box; } .ds-code { font-family: 'Barlow Condensed', 'Barlow', 'Arial Narrow', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.15; letter-spacing: 0.06em; text-transform: uppercase; color: #b2321f; } .ds-name { font-weight: 600; font-size: 16px; line-height: 1.25; } .ds-sub { font-size: 13px; color: #4e5b66; } .ds-foot { display: flex; align-items: center; gap: 4px 8px; margin-top: auto; padding-top: 8px; } .ds-qty { font-family: 'Barlow Condensed', 'Barlow', 'Arial Narrow', sans-serif; font-weight: 600; font-size: 24px; line-height: 1; font-variant-numeric: tabular-nums; color: #9a5b00; } .ds-qty small { margin-left: 4px; font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; font-weight: 400; font-size: 12px; color: #6b7884; } .ds-tag { font-family: 'Barlow Condensed', 'Barlow', 'Arial Narrow', sans-serif; display: inline-block; padding: 2px 6px; border-radius: 3px; font-weight: 600; font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; line-height: 1.2; } .ds-tag-low { background: #fbefd9; color: #9a5b00; } .ds-pull { display: block; width: 56px; height: 7px; margin: 7px auto 0; border-radius: 4px; background: #8c99a4; transition: background-color 150ms, transform 150ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-drawer:hover .ds-pull, .ds-drawer:focus-visible .ds-pull { background: #d2452f; transform: scaleX(1.15); }"
+    },
+    {
+      "name": "Stock Stepper",
+      "kind": "custom",
+      "refersTo": "step-button",
+      "description": "Minus and plus steps around the condensed stock read-out in the detail panel.",
+      "html": "<div class=\"ds-stock\"><button class=\"ds-step\" aria-label=\"Quitar una unidad\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\"><path d=\"M5 12h14\"/></svg></button><div class=\"ds-read\"><strong>42</strong><span>unidades</span></div><button class=\"ds-step\" aria-label=\"Añadir una unidad\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg></button></div>",
+      "css": ".ds-stock { font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; display: grid; grid-template-columns: 64px 1fr 64px; align-items: center; gap: 12px; max-width: 360px; } .ds-step { display: grid; place-items: center; width: 64px; height: 64px; border: 1px solid #aab6c0; border-radius: 4px; background: #fff; color: #1a232b; cursor: pointer; transition: background-color 120ms, border-color 120ms, transform 100ms; } .ds-step:hover { border-color: #2f4a63; } .ds-step:active { transform: scale(0.96); background: #d5dde4; } .ds-step:focus-visible { outline: 2px solid #d2452f; outline-offset: 2px; } .ds-read { display: grid; justify-items: center; } .ds-read strong { font-family: 'Barlow Condensed', 'Barlow', 'Arial Narrow', sans-serif; font-weight: 600; font-size: 48px; line-height: 1; font-variant-numeric: tabular-nums; color: #1a232b; } .ds-read span { font-size: 14px; color: #4e5b66; }"
+    },
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": "search-input",
+      "description": "Steel shell with brand, search and the red add action.",
+      "html": "<header class=\"ds-bar\"><strong class=\"ds-brand\">Inventario del taller</strong><label class=\"ds-search\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\"><circle cx=\"11\" cy=\"11\" r=\"6.5\"/><path d=\"m16 16 4.5 4.5\"/></svg><input placeholder=\"Buscar pieza, referencia o cajón\"></label><button class=\"ds-add\">Añadir artículo</button></header>",
+      "css": ".ds-bar { font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; display: flex; align-items: center; gap: 24px; padding: 12px 32px; background: #2f4a63; color: #fff; border-bottom: 1px solid #243a4f; } .ds-brand { font-size: 22px; font-weight: 600; letter-spacing: -0.01em; } .ds-search { position: relative; display: flex; align-items: center; flex: 1; max-width: 560px; } .ds-search svg { position: absolute; left: 14px; color: #b9c7d3; pointer-events: none; } .ds-search input { font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; width: 100%; height: 46px; padding: 0 14px 0 44px; border: 1px solid #47627b; border-radius: 4px; background: #243a4f; color: #fff; font-size: 16px; transition: background-color 150ms, color 150ms, border-color 150ms; } .ds-search input::placeholder { color: #a9b9c7; } .ds-search input:hover { border-color: #8c99a4; } .ds-search input:focus, .ds-search input:focus-visible { outline: none; background: #fff; border-color: #fff; color: #1a232b; } .ds-search:focus-within svg { color: #4e5b66; } .ds-add { font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; min-height: 46px; padding: 0 18px; border: 0; border-radius: 4px; background: #d2452f; color: #fff; font-weight: 600; font-size: 16px; cursor: pointer; } .ds-add:hover { background: #b33622; } .ds-add:active { transform: translateY(1px); } .ds-add:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Gabetero de piezas",
+    "overview": "The inventory is a small-parts cabinet. Every item is a drawer: a pale steel face holding a white label card in a grey metal frame, with a pull underneath. The drawer code, which is the item's location, is the first thing printed on the label, in red condensed capitals, because the question the owner brings is \"where is it\". The cabinet sits inside a powder-coated steel-blue shell (top bar, sheet headers) over a cool steel-grey floor.\n\nThe world is industrial and plain on purpose: squared corners, one-pixel rules, a single red accent borrowed from a drawer pull, and condensed capitals for anything that is a code or a count. Depth comes from the physical stack of cabinet, drawer face and label card, built with tone and borders rather than shadows. Opening a drawer slides a panel out from the right like a pulled drawer; on a phone it rises to fill the screen.\n\nIt refuses the category default: a grey admin table with a blue button and a sidebar.",
+    "keyCharacteristics": [
+      "Drawer grid inside a dark steel cabinet frame, 2 columns on phone, auto-filled at 232px minimum on wider screens.",
+      "Location code in red Barlow Condensed caps leads every label.",
+      "One accent, the red pull, for the primary action, focus and the selected drawer.",
+      "Flat tonal layering: cabinet, drawer face, label card; no card shadows.",
+      "Barlow for everything, Barlow Condensed for codes, quantities and section labels."
+    ],
+    "rules": [
+      {
+        "name": "The One Pull Rule",
+        "body": "Red belongs to the drawer pull: the primary action, focus, the selected drawer and the location code. Nothing else is red except the out-of-stock state, which uses its own darker Out Red.",
+        "section": "colors"
+      },
+      {
+        "name": "The Swatch-Only Rule",
+        "body": "Group inks never fill a surface, tint text or color a border; they are 10px swatches and nothing more.",
+        "section": "colors"
+      },
+      {
+        "name": "The Condensed Caps Rule",
+        "body": "Barlow Condensed is for things printed on a label: codes, counts, tags and section labels. Names, sentences and buttons stay in Barlow.",
+        "section": "typography"
+      },
+      {
+        "name": "The Stacked Steel Rule",
+        "body": "Drawers, label cards, chips and panels never cast shadows; separation comes from tone and one-pixel borders.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** lead every item with its location code in Barlow Condensed 600 uppercase, Pull Ink (#b2321f), before the name.",
+      "**Do** build depth from the cabinet stack: Cabinet (#3b566f) frame, Drawer Face (#c9d3db) front, white label card inside a 3px Frame Grey (#8c99a4) frame.",
+      "**Do** keep Drawer-Pull Red (#d2452f) for the primary action, focus outline, selected drawer and the drawer pull.",
+      "**Do** use Barlow Condensed with tabular figures for every quantity and count.",
+      "**Do** keep corners between 2px and 6px and borders at 1px, except the 3px label frame.",
+      "**Do** keep touch targets at least 44px (buttons 46px, steps 64px, chips 40px with spacing).",
+      "**Do** show stock state as text color plus a word tag (\"Reponer\", \"Agotado\"), never color alone."
+    ],
+    "donts": [
+      "**Don't** add shadows to drawers, label cards, chips, lists or sheets; the only cast shadow is the phone's floating add button (0 6px 18px rgba(26, 35, 43, 0.3)).",
+      "**Don't** introduce a second accent color or use red for decoration.",
+      "**Don't** fill surfaces or tint text with the group inks; they stay 10px swatches.",
+      "**Don't** set names, sentences or buttons in condensed caps.",
+      "**Don't** fall back to a grey admin table with a blue button and a sidebar.",
+      "**Don't** show invented photographs of parts; the product has none yet."
+    ]
+  }
+}

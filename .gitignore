@@ -1,0 +1,14 @@
+# Dependencies and builds
+node_modules/
+dist/
+
+# Live inventory data (stays on this computer)
+backend/database/*.sqlite
+backend/database/*.sqlite-*
+
+# Local tooling and test captures
+.env
+.claude/
+.playwright/
+.impeccable/review/
+*.log
